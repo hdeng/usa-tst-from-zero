@@ -16,3 +16,5 @@ the proofs are inside app.js.
 
 Problems: USA Team Selection Test, 2007 to 2026. Statements are shortened; each links to the original.
 Font: Inter, by The Inter Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org).
+A few math symbols: DejaVu Sans, by the DejaVu fonts team, free license (https://dejavu-fonts.github.io/License.html).
+Lean proofs: the lean folder of the repository, https://github.com/hdeng/usa-tst-from-zero
