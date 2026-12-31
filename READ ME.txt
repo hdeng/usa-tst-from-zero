@@ -1,0 +1,18 @@
+USA TST from zero
+=================
+
+To open it: unzip this folder, then double-click index.html.
+It needs no internet, account or installation. Links to original statements do need internet.
+
+Keep the files together. index.html needs app.js, style.css, fonts and videos beside it.
+
+To put it online: upload the whole folder to any static web host, such as GitHub Pages,
+Netlify or Cloudflare Pages. index.html is the start page.
+
+Your progress is saved only in your own browser.
+
+The page asks readers to try each problem before opening the proof, but this is an honor system:
+the proofs are inside app.js.
+
+Problems: USA Team Selection Test, 2007 to 2026. Statements are shortened; each links to the original.
+Font: Inter, by The Inter Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org).
