@@ -1,6 +1,6 @@
 # Lean proofs
 
-Each file `PNNN.lean` proves one USA TST problem in [Lean 4](https://lean-lang.org) with [Mathlib](https://github.com/leanprover-community/mathlib4). `NNN` is the problem's number on the map of all 127. The main theorem is the last one in the file, and its comment gives the problem in words.
+Each file `PNNN.lean` proves one USA TST problem in [Lean 4](https://lean-lang.org) with [Mathlib](https://github.com/leanprover-community/mathlib4). `NNN` is the problem's number on the map of all 127. The main theorem is named after the problem, for example `tst2008_p4`, and its comment gives the problem in words.
 
 Lean confirms the statement written in the file. Each statement was compared with the original problem by an AI, not by a human expert. A Lean proof can follow a different route from the film or lab for the same problem.
 
