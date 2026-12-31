@@ -27,3 +27,6 @@ video{width:100%;display:block;border-radius:8px;background:#10151C;aspect-ratio
 .ch:hover{background:var(--fill3)}.ch.on{background:var(--fill)}.ch span{color:var(--ink3);font-variant-numeric:tabular-nums;min-width:36px}
 @media print{video,.btn,.pill{display:none}}
 @media(max-width:560px){h1{font-size:23px}}
+
+.films{position:relative;display:flex;flex-direction:column;gap:2px;max-height:560px;overflow-y:auto;border:1px solid var(--line);border-radius:8px;padding:6px}.films .ch span{min-width:62px}.films .ch{flex:none}sub{font-size:.75em;line-height:0}
+.two{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}.two>:first-child{flex:2 1 480px;min-width:0}.two>:last-child{flex:1 1 270px;min-width:0}
